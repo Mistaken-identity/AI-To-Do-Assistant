@@ -1,0 +1,21 @@
+{
+  "name": "ai-todo-assistant",
+  "version": "1.0.0",
+  "description": "A futuristic AI-powered todo assistant with advanced UI",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000",
+    "dev": "npx http-server -p 3000 -c-1"
+  },
+  "keywords": [
+    "ai",
+    "todo",
+    "assistant",
+    "futuristic"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}
